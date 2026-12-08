@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-hdr-display-support — display capability inspection.
 //!
 //! Parses EDID base blocks + CEA-861 extensions from

@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 fn main() {
     let conns = hdr_display_support::connectors();
     if conns.is_empty() {
