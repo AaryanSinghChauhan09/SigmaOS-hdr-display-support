@@ -110,7 +110,6 @@ pub fn parse_edid(bytes: &[u8]) -> Option<Edid> {
     // CEA extension scan
     let mut has_cea = false;
     let mut cea_blocks = Vec::new();
-    let mut hdr_meta = false;
     for ext_off in [128usize, 256, 384, 512] {
         if bytes.len() < ext_off + 128 {
             break;
@@ -133,7 +132,7 @@ pub fn parse_edid(bytes: &[u8]) -> Option<Edid> {
             if tag & 0x80 != 0 || tag <= 0x7f {
                 // data block tag is lower 7 bits; 0x80 flag = video
                 let base = tag & 0x7f;
-                if base >= 1 && base <= 0x7e {
+                if (1..=0x7e).contains(&base) {
                     cea_blocks.push((base, len as u8));
                 }
                 // extended tag 7 subtag for HDR? HDR static metadata uses CTA tag... best-effort:
@@ -152,7 +151,7 @@ pub fn parse_edid(bytes: &[u8]) -> Option<Edid> {
         break; // first CEA ext is enough
     }
     // HDR static metadata: CTA-861 uses extended tag; best-effort flag if any block tag 0x87? Leave heuristic:
-    hdr_meta = cea_blocks.iter().any(|(t, _)| *t == 0x87); // undocumented; keep false unless found
+    let hdr_meta = cea_blocks.iter().any(|(t, _)| *t == 0x87);
     Some(Edid {
         manufacturer: manufacturer_name(mfr),
         product_code: product,
