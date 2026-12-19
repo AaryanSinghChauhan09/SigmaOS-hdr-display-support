@@ -1,6 +1,6 @@
 ---
 name: sigmaos-hdr-display-support-maintenance
-description: Maintain SigmaOS-hdr-display-support (system): HDR Display Support
+description: "Maintain SigmaOS-hdr-display-support (system): HDR Display Support"
 ---
 
 # SigmaOS-hdr-display-support Maintenance & Parity Skill
