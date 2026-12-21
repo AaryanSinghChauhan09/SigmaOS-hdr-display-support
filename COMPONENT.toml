@@ -7,7 +7,7 @@ description = "HDR Display Support"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-hdr-display-support"]
 depends_on = []
 
 [maturity]
