@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** HDR Display Support
+- **Description:** Display capability inspection.
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-hdr-display-support` · Version `0.1.0` · Kind `graphics` · Category `Graphics`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

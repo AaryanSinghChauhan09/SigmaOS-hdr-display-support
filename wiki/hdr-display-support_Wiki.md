@@ -1,6 +1,6 @@
 # SigmaOS-hdr-display-support Component Wiki
 
-HDR Display Support
+Display capability inspection.
 
 ## Component contract
 

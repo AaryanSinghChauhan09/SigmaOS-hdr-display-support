@@ -1,10 +1,10 @@
 # SigmaOS-hdr-display-support
 
-HDR Display Support
+Display capability inspection.
 
 ## Overview
 
-`SigmaOS-hdr-display-support` — HDR Display Support. It follows the fleet-wide
+`SigmaOS-hdr-display-support` — Display capability inspection.. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

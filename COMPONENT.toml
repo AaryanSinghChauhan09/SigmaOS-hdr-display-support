@@ -3,7 +3,7 @@ name = "SigmaOS-hdr-display-support"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "HDR Display Support"
+description = "Display capability inspection."
 upstream = []
 
 [contract]

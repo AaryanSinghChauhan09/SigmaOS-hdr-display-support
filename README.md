@@ -1,6 +1,6 @@
 # SigmaOS-hdr-display-support
 
-- **Description:** HDR Display Support
+- **Description:** Display capability inspection.
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~310 non-empty LOC
 - **Tests:** `tests/` present
