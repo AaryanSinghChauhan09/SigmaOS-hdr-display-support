@@ -4,7 +4,7 @@ HDR Display Support
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-hdr-display-support`
 - **Maturity:** Implemented
 - **Language:** rust
 
